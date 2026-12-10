@@ -61,11 +61,11 @@ inline void bfs(int st) {
             int v=e[i];
             // 搜到同一朵花，或者已匹配边，或者奇点，则跳过
             if (find(u)==find(v) || mat[u]==v || cat[v]==1) continue;
-            if (!cat[v]) { // 未分类，这里可以形成花
+            if (!cat[v]) { // 偶点，这里可以形成花
                 int anc=lca(u,v);
                 merge(u,v,anc);
                 merge(v,u,anc);
-            } else { // 已分类，更新 fa
+            } else { // 未分类，更新 fa
                 fa[v]=u;
                 if (!mat[v]) { // 偶点，完成增广
                     while (v) {
