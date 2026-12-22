@@ -1,7 +1,7 @@
 ---
 title: 省选数学知识点
-date: 2026-12-06 21:56:00
-updated: 2026-12-06 21:56:00
+date: 2026-12-22 19:57:30
+updated: 2026-12-22 19:57:30
 tags: [OI, 数学, AI 好文推荐]
 categories: [AI 好文推荐]
 summary: GPT-6.3 Astra 的省选数学专题备战指南
